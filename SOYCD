@@ -1,0 +1,40 @@
+index.html
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shine On You Crazy Diamond</title>
+<style>
+body{margin:0;font-family:system-ui;background:#0b0b10;color:#fff}
+header{padding:16px;border-bottom:1px solid #333;text-align:center}
+.hero{padding:90px 20px;text-align:center}
+.btn{display:inline-block;padding:14px 22px;border-radius:14px;background:#ff4bd8;color:#140012;text-decoration:none;font-weight:700}
+.grid{display:grid;gap:20px;max-width:900px;margin:60px auto;padding:0 20px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{border:1px solid #333;border-radius:18px;padding:20px;background:#121222;text-align:center}
+footer{padding:30px;color:#aaa;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+<h2>💎 Shine On You Crazy Diamond</h2>
+</header>
+
+<section class="hero">
+<h1>Jewellery that hits different</h1>
+<p>Modern lab-grown diamonds with attitude.</p>
+<a class="btn" href="#">Shop Now</a>
+</section>
+
+<section class="grid">
+<div class="card">Engagement Rings</div>
+<div class="card">Earrings</div>
+<div class="card">Necklaces</div>
+</section>
+
+<footer>© Shine On You Crazy Diamond</footer>
+
+</body>
+</html>
